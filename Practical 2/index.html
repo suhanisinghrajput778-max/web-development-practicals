@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Event Registration</title>
+</head>
+
+<body>
+
+    <h1>College Event Registration Form</h1>
+
+    <p>Welcome to our college annual event!
+       Please fill out the form to register.</p>
+
+    <hr>
+
+    <form>
+
+        <label for="name">Participant Name:</label><br>
+        <input type="text" id="name" name="name"
+        placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"
+        placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+        placeholder="Enter phone number"
+        pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <h3>Select Event Category:</h3>
+
+        <input type="radio" id="technical"
+        name="category" value="Technical" required>
+        <label for="technical">Technical</label>
+        <br>
+
+        <input type="radio" id="cultural"
+        name="category" value="Cultural">
+        <label for="cultural">Cultural</label>
+        <br>
+
+        <input type="radio" id="sports"
+        name="category" value="Sports">
+        <label for="sports">Sports</label>
+        <br><br>
+
+        <input type="checkbox" id="terms"
+        name="terms" required>
+        <label for="terms">
+            I accept the Terms and Conditions
+        </label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <hr>
+
+    <p>Thank you for registering!</p>
+
+</body>
+</html>
